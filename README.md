@@ -32,6 +32,6 @@ Cet utilitaire peut s’exécuter en ligne de commande ou en arrière-plan, et s
 
 ### 2. Installation
 ```bash
-git clone https://github.com/<ton-utilisateur>/auto_renamer.git
+git clone https://github.com/rebbeka01/auto_renamer.git
 cd auto_renamer
 python main.py --help
